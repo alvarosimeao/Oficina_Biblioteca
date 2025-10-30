@@ -1,0 +1,16 @@
+{
+  "name": "oficina_biblioteca",
+  "version": "1.0.0",
+  "description": "",
+  "main": "oficina_biblioteca",
+  "scripts": {
+    "start": "tsx src/biblioteca.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
